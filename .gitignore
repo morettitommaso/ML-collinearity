@@ -1,4 +1,7 @@
 README.md
 report/report.Rmd
+report/report.pdf
+
+src/__init__.py
 
 trash.ipynb
